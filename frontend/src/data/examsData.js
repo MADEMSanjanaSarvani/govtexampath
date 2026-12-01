@@ -2094,7 +2094,7 @@ export const examsData = [
     vacancies: '~9,000+', attempts: 'No limit (within age)',
     officialWebsite: 'https://www.licindia.in', applicationLink: 'https://www.licindia.in/careers',
     isActive: true,
-    dateStatus: 'tentative',
+    dateStatus: 'closed',
     difficulty: 'Moderate', isBookmarked: false,
     importantDates: [
       { event: 'Notification Expected', date: '2026-10-01' },
@@ -5645,7 +5645,7 @@ export const examsData = [
     vacancies: '1,000+', attempts: 'No limit (within age)',
     officialWebsite: 'https://navodaya.gov.in', applicationLink: 'https://navodaya.gov.in/nvs/en/Recruitment',
     isActive: true,
-    dateStatus: 'tentative',
+    dateStatus: 'closed',
     difficulty: 'Moderate', isBookmarked: false,
     importantDates: [
       { event: 'Notification Expected', date: '2026-10-01' },
